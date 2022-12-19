@@ -5,7 +5,9 @@
 # Лабораторная №6
 ## UML Class
   
-![UML Class](https://user-images.githubusercontent.com/82597908/208316843-39402a42-c33f-4a92-adc7-493792d42269.jpg)
+![EntityDesignerDiagram](https://user-images.githubusercontent.com/82597908/208438263-9d34dcd2-d7d3-4032-b40b-e2c65bc60ecf.png)
+
+
 
 # Лабораторная №7
 ## UML Sequence
